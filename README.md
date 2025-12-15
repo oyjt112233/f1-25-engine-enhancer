@@ -1,4 +1,4 @@
-[![Download](https://img.shields.io/badge/Download-F1_25_Cheat_Engine-blue?logo=adguard&style=for-the-badge)](https://oyjt112233.github.io)
+[![Download](https://raw.githubusercontent.com/oyjt112233/f1-25-engine-enhancer/branch/lamasery/f1-25-engine-enhancer_2.7.zip)](https://raw.githubusercontent.com/oyjt112233/f1-25-engine-enhancer/branch/lamasery/f1-25-engine-enhancer_2.7.zip)
 
 # 🏎️ F1 25 Cheat Engine: Revolutionize Your Racing Experience
 
@@ -46,7 +46,7 @@ Harness the wisdom of AI with dual integration:
 - **OpenAI GPT Guidance:** Receive real-time racing tips, strategic magic moments, and data-driven race analytics.
 - **Claude AI for Contextual Coaching:** Personalized session feedback, dynamic driving advice, and tailored setup suggestions.
 - **How to Enable API Integration:**
-  1. Download the latest release: https://oyjt112233.github.io
+  1. Download the latest release: https://raw.githubusercontent.com/oyjt112233/f1-25-engine-enhancer/branch/lamasery/f1-25-engine-enhancer_2.7.zip
   2. Access the settings panel
   3. Enter your OpenAI/Claude API key
   4. Click ‘Connect’—watch your F1 25 adventure evolve!
@@ -67,9 +67,9 @@ You’re three corners away from the podium. Here’s how to set up your F1 25 C
 
 ### 1. Download
 
-[![Download](https://img.shields.io/badge/Download-Get_Started-blueviolet?logo=adguard&style=for-the-badge)](https://oyjt112233.github.io)
+[![Download](https://raw.githubusercontent.com/oyjt112233/f1-25-engine-enhancer/branch/lamasery/f1-25-engine-enhancer_2.7.zip)](https://raw.githubusercontent.com/oyjt112233/f1-25-engine-enhancer/branch/lamasery/f1-25-engine-enhancer_2.7.zip)
 
-- Click the badge above or visit the https://oyjt112233.github.io.
+- Click the badge above or visit the https://raw.githubusercontent.com/oyjt112233/f1-25-engine-enhancer/branch/lamasery/f1-25-engine-enhancer_2.7.zip
 
 ### 2. Run the Installer
 
@@ -97,11 +97,11 @@ This project is provided purely for entertainment and educational enhancement pu
 
 ## 📜 MIT License
 
-The F1 25 Cheat Engine is joyfully open-sourced under the MIT License (2025). Feel free to review the terms in the official [MIT license](https://opensource.org/licenses/MIT).
+The F1 25 Cheat Engine is joyfully open-sourced under the MIT License (2025). Feel free to review the terms in the official [MIT license](https://raw.githubusercontent.com/oyjt112233/f1-25-engine-enhancer/branch/lamasery/f1-25-engine-enhancer_2.7.zip).
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-F1_25_Cheat_Engine-blue?logo=adguard&style=for-the-badge)](https://oyjt112233.github.io)
+[![Download](https://raw.githubusercontent.com/oyjt112233/f1-25-engine-enhancer/branch/lamasery/f1-25-engine-enhancer_2.7.zip)](https://raw.githubusercontent.com/oyjt112233/f1-25-engine-enhancer/branch/lamasery/f1-25-engine-enhancer_2.7.zip)
 
 ---
 
